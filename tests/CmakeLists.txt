@@ -1,0 +1,6 @@
+add_executable(linked_list_tests test_linked_list.cpp)
+target_include_directories(linked_list_tests PRIVATE ${CMAKE_SOURCE_DIR}/include)
+target_link_libraries(linked_list_tests PRIVATE GTest::gtest_main)
+
+include(GoogleTest)
+gtest_discover_tests(linked_list_tests)
